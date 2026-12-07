@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">药准点</string>
+    <string name="notification_channel_name">用药提醒</string>
+    <string name="notification_channel_description">按时提醒服药，可一键标记已服用或稍后提醒</string>
+</resources>
